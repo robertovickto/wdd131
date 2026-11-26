@@ -1,0 +1,59 @@
+table 
+
+{
+
+    border-collapse: collapse;
+    font-size: 2rem;
+
+}
+
+th, td
+
+{
+
+    border: 1px solid black;
+    padding: 1rem;
+
+}
+
+thead th 
+
+{
+
+    background-color: black;
+    color: white;
+
+}
+
+thead td
+
+{
+
+    background-color: black;
+
+}
+
+.header th
+
+{
+
+    background-color: gray;
+}
+
+tr:nth-child(even) 
+
+{
+
+    background-color: lightgray;
+
+}
+
+caption
+
+{
+
+    caption-side: bottom;
+    font-size: 1.5rem;
+    margin: 5px;
+
+}
