@@ -1,0 +1,224 @@
+*
+
+{
+
+    box-sizing: border-box;
+
+}
+
+body
+
+{
+
+    max-width: 800px;
+    width: 100%;
+    margin: auto;
+
+}
+
+header, footer
+
+{
+
+    background-color: #324c3a;
+    color: #eeeeec;
+    font-family: "Montserrat", sans-serif;
+
+}
+
+header
+
+{
+
+    display: flex;
+    align-items: center;
+
+}
+
+header img
+
+{
+
+    width: 100px;
+    height: auto;
+    margin: 1rem;
+
+}
+
+header div p
+
+{
+
+    margin: 0;
+    border-bottom: 2px solid #ff4500;
+
+}
+
+h1
+
+{
+
+    margin: 0;
+    font-size: 2.5rem;
+
+}
+
+main
+
+{
+
+    background-color: #eeeeec;
+    font-family: "Montserrat", sans-serif;
+    font-size: .8rem;
+    padding: 1rem;
+}
+
+h2
+
+{
+
+    border-bottom: 2px solid #ff4500;
+    color: #324c3a;
+    width: fit-content;
+
+}
+
+.color-schema
+
+{
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+
+}
+
+.color-schema h2
+
+{
+
+    flex-basis: 100%;
+    border-bottom: none;
+
+}
+
+.color-schema h2 span
+
+{
+
+    border-bottom: 2px solid #ff4500;
+
+}
+
+.color-schema div
+
+{
+
+    border: 1px solid black;
+    border-radius: 10px;
+    padding-top: 50px;
+    overflow: hidden;
+
+}
+
+.color-schema div h3, .color-schema div p
+
+{
+
+    background-color: white;
+    margin: 0;
+   
+}
+
+.color-schema div h3
+
+{
+
+    padding-top: 5px;
+    padding-left: 20px;
+    padding-right: 30px;
+
+}
+
+.color-schema div p
+
+{
+
+    font-size: .8rem;
+    padding-bottom: 5px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+}
+
+.color-schema .green
+
+{
+
+    background-color: #324c3a;
+
+}
+
+.color-schema .silver
+
+{
+
+    background-color: #eeeeec;
+
+}
+
+.color-schema .orange
+
+{
+
+    background-color: #ff4500;
+
+}
+
+.color-schema .black
+
+{
+
+    background-color: #000000;
+
+}
+
+.wireframe
+
+{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+
+}
+
+.mobile
+
+{
+
+    height: auto;
+    max-width: 500px;
+    width: 100%;
+
+}
+
+.desktop
+
+{
+
+    height: auto;
+    max-width: 700px;
+    width: 100%;
+
+}
+
+footer
+
+{
+
+    padding: 40px;
+    text-align: center;
+    
+}
