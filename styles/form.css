@@ -32,11 +32,18 @@ footer
 
 }
 
+main
+
+{
+    
+    background-color: #eeeeec;
+
+}
+
 .review-form
 
 {
 
-    background-color: #eeeeec;
     border-radius: 5px;
     margin: 20px 0;
     padding: 1rem;
@@ -209,4 +216,27 @@ footer p
 
     padding: 5px;
 
+}
+
+
+@media screen and (min-width: 800px)
+
+{
+
+    body
+
+    {
+
+        max-width: 800px;
+        width: 100%;
+
+    }
+
+    .review-form
+
+    {
+
+        width: 55%;
+    }
+    
 }

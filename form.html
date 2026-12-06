@@ -10,6 +10,10 @@
 
     <title> Product Review Form </title>
 
+    <meta name="author" content="Roberto Vickto">
+
+    <meta name="description" content="Web page for a product review form, requiring a product selection, a rating, and a date of installation, with optional inputs for useful features, username, and written review">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -54,11 +58,11 @@
         
             <div> Overall Rating </div>
 
-                <label> * <input type="radio" name="rating" value="one-star" required> </label>
-                <label> ** <input type="radio" name="rating" value="two-stars"> </label>
-                <label> *** <input type="radio" name="rating" value="three-stars"> </label>
-                <label> **** <input type="radio" name="rating" value="four-stars"> </label>
-                <label> ***** <input type="radio" name="rating" value="five-stars"> </label>
+                <label> * <input type="radio" name="rating" id="oneStar" value="one-star" required> </label>
+                <label> ** <input type="radio" name="rating" id="twoStars" value="two-stars" required> </label>
+                <label> *** <input type="radio" name="rating" id="threeStars" value="three-stars" required> </label>
+                <label> **** <input type="radio" name="rating" id="fourStars" value="four-stars" required> </label>
+                <label> ***** <input type="radio" name="rating" id="fiveStars" value="five-stars" required> </label>
 
         </section>
 
