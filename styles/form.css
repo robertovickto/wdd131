@@ -1,0 +1,212 @@
+*
+
+{
+
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+body 
+
+{
+
+    font-family: "Montserrat", sans-serif;
+    margin: 0 auto;
+    max-width: 500px;
+    width: 100%;
+
+}
+
+header,
+footer 
+
+{
+
+    background-color: #324c3a;
+    color: #eeeeec;
+    font-family: "Montserrat", sans-serif;
+    padding: 1rem;
+    text-align: center;
+
+}
+
+.review-form
+
+{
+
+    background-color: #eeeeec;
+    border-radius: 5px;
+    margin: 20px 0;
+    padding: 1rem;
+
+}
+
+.review-form section
+
+{
+
+    margin-bottom: 20px;
+
+}
+
+.pName label,
+.date label,
+.review label,
+.username label
+
+{
+
+    color: #324c3a;
+    display: block;
+    font-weight: 600;
+    /* border-bottom: 2px solid #ff4500; */
+    
+
+}
+
+.pName select,
+.date input,
+.review textarea,
+.username input,
+input[type="submit"]
+
+{
+
+    appearance: none;
+    border-radius: 5px;
+    border: 2px solid #ff4500;
+    display: block;
+    font-family: inherit;
+    margin-top: 5px;
+    padding: .7rem;
+    width: 100%;
+
+}
+
+.pName select
+
+{
+
+    text-transform: capitalize;
+}
+
+.rating div
+
+{
+
+    font-weight: 600;
+    margin-bottom: 5px;
+    width: 100%;
+
+}
+
+.rating
+
+{
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+
+}
+
+.rating label
+
+{
+
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+
+}
+
+.rating input
+
+{
+
+    accent-color: #ff4500;
+    height: 20px;
+    width: 20px;
+
+}
+
+.features div
+
+{
+
+    color: #324c3a;
+    font-weight: 600;
+    margin-bottom: 10px;
+
+}
+
+.features label
+
+{
+
+    display: flex;
+    gap: 5px;
+    margin-bottom: 5px;
+
+}
+
+.features input
+
+{
+
+    accent-color: #ff4500;
+    height: 20px;
+    width: 20px;
+
+}
+
+.review textarea
+
+{
+
+    height: 80px;
+    resize: none;
+
+}
+
+.review span,
+.username span,
+.features span
+
+{
+
+    font-style: italic;
+    font-weight: lighter;
+    color: #6B1D00;
+    background-color: #eeeeec;
+
+}
+
+.review-form input[type="submit"]
+
+{
+
+    background-color: #324c3a;
+    color: #eeeeec;
+
+}
+
+h2
+
+{
+
+    font-size: 1rem;
+    margin: 20px;
+    color: #324c3a;
+}
+
+footer p
+
+{
+
+    padding: 5px;
+
+}
